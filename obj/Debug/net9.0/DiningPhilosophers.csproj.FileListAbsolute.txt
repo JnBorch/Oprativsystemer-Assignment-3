@@ -1,0 +1,14 @@
+C:\Users\Jnbor\OneDrive - USN\Dokumenter\USN\USN Porsgrunn\4 Semester\Operativsystem\oblig 3\DiningPhilosophers\bin\Debug\net9.0\DiningPhilosophers.exe
+C:\Users\Jnbor\OneDrive - USN\Dokumenter\USN\USN Porsgrunn\4 Semester\Operativsystem\oblig 3\DiningPhilosophers\bin\Debug\net9.0\DiningPhilosophers.deps.json
+C:\Users\Jnbor\OneDrive - USN\Dokumenter\USN\USN Porsgrunn\4 Semester\Operativsystem\oblig 3\DiningPhilosophers\bin\Debug\net9.0\DiningPhilosophers.runtimeconfig.json
+C:\Users\Jnbor\OneDrive - USN\Dokumenter\USN\USN Porsgrunn\4 Semester\Operativsystem\oblig 3\DiningPhilosophers\bin\Debug\net9.0\DiningPhilosophers.dll
+C:\Users\Jnbor\OneDrive - USN\Dokumenter\USN\USN Porsgrunn\4 Semester\Operativsystem\oblig 3\DiningPhilosophers\bin\Debug\net9.0\DiningPhilosophers.pdb
+C:\Users\Jnbor\OneDrive - USN\Dokumenter\USN\USN Porsgrunn\4 Semester\Operativsystem\oblig 3\DiningPhilosophers\obj\Debug\net9.0\DiningPhilosophers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jnbor\OneDrive - USN\Dokumenter\USN\USN Porsgrunn\4 Semester\Operativsystem\oblig 3\DiningPhilosophers\obj\Debug\net9.0\DiningPhilosophers.AssemblyInfoInputs.cache
+C:\Users\Jnbor\OneDrive - USN\Dokumenter\USN\USN Porsgrunn\4 Semester\Operativsystem\oblig 3\DiningPhilosophers\obj\Debug\net9.0\DiningPhilosophers.AssemblyInfo.cs
+C:\Users\Jnbor\OneDrive - USN\Dokumenter\USN\USN Porsgrunn\4 Semester\Operativsystem\oblig 3\DiningPhilosophers\obj\Debug\net9.0\DiningPhilosophers.csproj.CoreCompileInputs.cache
+C:\Users\Jnbor\OneDrive - USN\Dokumenter\USN\USN Porsgrunn\4 Semester\Operativsystem\oblig 3\DiningPhilosophers\obj\Debug\net9.0\DiningPhilosophers.dll
+C:\Users\Jnbor\OneDrive - USN\Dokumenter\USN\USN Porsgrunn\4 Semester\Operativsystem\oblig 3\DiningPhilosophers\obj\Debug\net9.0\refint\DiningPhilosophers.dll
+C:\Users\Jnbor\OneDrive - USN\Dokumenter\USN\USN Porsgrunn\4 Semester\Operativsystem\oblig 3\DiningPhilosophers\obj\Debug\net9.0\DiningPhilosophers.pdb
+C:\Users\Jnbor\OneDrive - USN\Dokumenter\USN\USN Porsgrunn\4 Semester\Operativsystem\oblig 3\DiningPhilosophers\obj\Debug\net9.0\DiningPhilosophers.genruntimeconfig.cache
+C:\Users\Jnbor\OneDrive - USN\Dokumenter\USN\USN Porsgrunn\4 Semester\Operativsystem\oblig 3\DiningPhilosophers\obj\Debug\net9.0\ref\DiningPhilosophers.dll
